@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Para ti guapa &#10083;&#65039;
+    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        width: auto;
+        height: auto;
+      }
+      .google-sans-code {
+        font-family: "Google Sans Code", monospace;
+        font-optical-sizing: auto;
+        font-style: normal;
+      }
+      body {
+        width: 100vw;
+        height: auto;
+        background: linear-gradient(to bottom, #1a2980, #26d0ce);
+        font-family: "Arial Rounded MT Bold", sans-serif;
+        text-align: center;
+        padding: 15px;
+        color: white;
+        margin: 0;
+        min-height: 100vh;
+      }
+      h1 {
+        font-size: 1.5em;
+        margin: 10px 0;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      }
+      .audio-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 15px 0;
+        width: 100%;
+        max-width: 400px;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 15px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+      }
+      audio {
+        width: 100%;
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+      }
+      .controls {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      button {
+        background: rgba(255, 255, 255, 0.9);
+        color: #1a2980;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 50px;
+        font-size: 0.9em;
+        cursor: pointer;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        flex: 1;
+        max-width: 120px;
+      }
+      .lyrics-container {
+        font-family: "Lobster Two", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        margin: 20px auto;
+        width: 95%;
+        height: 55vh;
+        overflow-y: auto;
+        scroll-behavior: smooth;
+        padding: 10px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .lyric-line {
+        margin: 15px 0;
+        opacity: 0.3;
+        transition: all 0.8s ease-out;
+        font-size: 1.1em;
+        line-height: 1.5;
+      }
+      .lyric-line.active {
+        opacity: 1;
+        transform: scale(1.05);
+        font-weight: bold;
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+        color: #fffacd;
+      }
+      .water-effect {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: -1;
+
+        animation: waterPulse 15s infinite alternate;
+      }
+      @keyframes waterPulse {
+        0% {
+          transform: scale(0.95);
+          opacity: 0.3;
+        }
+        100% {
+          transform: scale(1.05);
+          opacity: 0.6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="color: beige" class="google-sans-code">
+      Para cuando no estoy ahí &#10083;&#65039;...
+    </h1>
+    <p style="margin-bottom: 3rem; color: beige" class="google-sans-code">
+      Sé que hoy no te sientes al 100%, pero quiero que recuerdes lo increíble
+      que eres. Aguantas tormentas como nadie, y aún así sigues siendo luz.
+      <strong class="google-sans-code">Te quiero</strong> (y sí, hasta en estos
+      días).
+    </p>
+
+    <div class="water-effect"></div>
+    
+
+    <div
+      class="audio-container"
+      style="
+        position: sticky;
+        top: 1rem;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5rem;
+        gap: 2rem;
+      "
+    >
+    <div>
+        <h1 divstyle="color: beige;" class="google-sans-code">
+          Burbujas de Amor
+        </h1>
+  
+        <p style="opacity: 0.8; color: beige" class="google-sans-code">
+          Juan Luis Guerra
+        </p>
+      </div>
+      <audio id="audioPlayer" controls style="color: crimson">
+        <source src="https://fvmpqjxxjyxjgtwrybpy.supabase.co/storage/v1/object/public/regalos//Burbujas%20de%20Amor(MP3_160K).mp3" type="audio/mp3" />
+      </audio>
+    </div>
+
+    <div class="lyrics-container" id="lyricsBox">
+      <!-- Las letras se cargarán automáticamente -->
+    </div>
+    <p
+      style="font-size: 0.8em; width: 100%; padding: 4rem 0"
+      class="google-sans-code"
+    >
+    Esto es para ti, guapa; debido a la distancia que nos separa, no te puedo besar, pero eso es lo que yo anhelo.
+    &#10083;&#65039;
+    </p>
+
+    <script>
+      // LRC completo sincronizado con la canción (4:11 minutos)
+      const lrcText = `
+[00:05.50]Tengo un corazón
+[00:08.00]Mutilado de esperanza y de razón
+[00:13.00]Tengo un corazón
+[00:16.00]Que madruga donde quiera
+[00:20.00]¡Ay, ay, ay, ay, ay!
+[00:22.00]Y ese corazón
+[00:24.00]Se desnuda de impaciencia ante tu voz
+[00:28.80]Pobre corazón
+[00:32.00]Que no atrapa su cordura
+[00:36.00]Quisiera ser un pez
+[00:38.00]Para tocar mi nariz en tu pecera
+[00:42.00]Y hacer burbujas de amor por donde quiera
+[00:45.00]Oh, oh-oh, oh
+[00:47.00]Pasar la noche en vela
+[00:49.80]Mojado en ti
+[00:51.50]Un pez
+[00:53.00]Para bordar de corales tu cintura
+[00:57.00]Y hacer siluetas de amor bajo la luna
+[01:01.00]Oh, oh-oh, oh
+[01:03.00]Saciar esta locura 
+[01:05.00]Mojado en ti
+[01:15.00]Tururu, ah-ah
+[01:17.00]Tururu, ah-ah
+[01:23.00]Canta, corazón
+[01:26.00]Con un ancla imprescindible de ilusión
+[01:30.00]Sueña, corazón
+[01:33.00]No te nubles de amargura
+[01:36.80]¡Ay, ay, ay, ay, ay!
+[01:38.00]Y este corazón
+[01:40.00]Se desnuda de impaciencia ante tu voz
+[01:45.00]Pobre corazón
+[01:48.00]Que no atrapa su cordura
+[01:52.00]Quisiera ser un pez
+[01:54.00]Para tocar mi nariz en tu pecera
+[01:58.00]Y hacer burbujas de amor por dondequiera
+[02:01.60]Oh, oh-oh, oh
+[02:03.00]Pasar la noche en vela
+[02:06.00]Mojado en ti
+[02:08.80]Un pez
+[02:10.30]Para bordar de corales tu cintura
+[02:13.80]Y hacer siluetas de amor bajo la luna
+[02:17.80]Oh, oh-oh, oh
+[02:19.00]Saciar esta locura
+[02:21.50]Mojado en ti
+[02:26.00]Una noche para hundirnos
+[02:29.00]Hasta el fin
+[02:33.00]Cara a cara, beso a beso
+[02:37.00]Y vivir
+[02:41.00]Por siempre mojado en ti
+[02:57.00]Quisiera ser un pez
+[03:00.00]Para tocar mi nariz en tu pecera
+[03:04.00]Y hacer burbujas de amor por dondequiera
+[03:08.00]Oh, oh-oh, oh
+[03:09.00]Pasar la noche en vela
+[03:12.00]Mojado en ti
+[03:13.00]Un pez
+[03:16.00]Para bordar de cayenas tu cintura
+[03:19.00]Y hacer siluetas de amor bajo la luna
+[03:23.00]Oh, oh-oh, oh
+[03:24.00]Saciar esta locura
+[03:26.80]Mojado en ti
+[03:31.00](Para tocar mi nariz en tu pecera)
+[03:35.00](Y hacer burbujas de amor por dondequiera)
+[03:37.80]Oh, oh-oh, oh
+[03:40.00]Pasar la noche en vela
+[03:43.00]Mojado en ti
+[03:45.00]Un pez
+[03:47.00](Para bordar de cayenas tu cintura)
+[03:50.00](Y hacer siluetas de amor bajo la luna)
+[03:53.00]Oh, oh-oh, oh
+[03:55.00]Vaciar esta locura
+[03:58.00]Mojado en ti
+        `.trim();
+
+      // Parsear LRC
+      function parseLRC(lrc) {
+        return lrc
+          .split("\n")
+          .map((line) => {
+            const match = line.match(/^\[(\d+):(\d+)\.(\d+)\](.*)/);
+            if (match) {
+              const min = parseInt(match[1]);
+              const sec = parseInt(match[2]);
+              const ms = parseInt(match[3]);
+              return {
+                time: min * 60 + sec + ms / 100,
+                text: match[4].trim(),
+              };
+            }
+            return null;
+          })
+          .filter(Boolean);
+      }
+
+      // Inicializar
+      const lyricsData = parseLRC(lrcText);
+      const lyricsBox = document.getElementById("lyricsBox");
+      const audio = document.getElementById("audioPlayer");
+
+      // Insertar letras
+      lyricsData.forEach((line) => {
+        const div = document.createElement("div");
+        div.className = "lyric-line";
+        div.dataset.time = line.time;
+        div.innerHTML = line.text;
+        lyricsBox.appendChild(div);
+      });
+
+      // Sincronización
+      audio.addEventListener("timeupdate", () => {
+        const currentTime = audio.currentTime;
+        document.querySelectorAll(".lyric-line").forEach((line) => {
+          const lineTime = parseFloat(line.dataset.time);
+          const nextTime =
+            lyricsData.find((l) => l.time > lineTime)?.time || lineTime + 4;
+          const isActive = currentTime >= lineTime && currentTime < nextTime;
+
+          line.classList.toggle("active", isActive);
+
+          if (isActive) {
+            line.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        });
+      });
+
+      // Reset al pausar
+      audio.addEventListener("pause", () => {
+        document.querySelectorAll(".lyric-line.active").forEach((line) => {
+          line.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
